@@ -11,6 +11,8 @@ def self_check(text):
     assert "Day 7" in ENTRY and "without water" in ENTRY  # the week of neglect is felt
     assert "\n" not in ENTRY  # one line, like a real text
     assert ENTRY.endswith("stick.")  # punchline lands last, nothing after it
+    assert "I've" in ENTRY and "Hydrate me" in ENTRY  # first-person plant, direct plea
+    assert "cactus is taking bets" in ENTRY  # the escalation gag stays in
     return True
 
 
