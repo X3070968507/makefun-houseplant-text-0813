@@ -1,7 +1,7 @@
 """One funny text message from a houseplant to the owner who forgot to water it for a week."""
 import os
 
-ENTRY = 'Day 7 without water: I have named the dust, drafted my will, and the cactus is taking bets on me.'
+ENTRY = "Day 7 without water: I've named the dust, drafted my will, and the cactus is taking bets. Hydrate me or inherit a very dramatic stick."
 LIMIT = 160
 
 
@@ -10,6 +10,7 @@ def self_check(text):
     assert 1 <= len(text) <= LIMIT, f"{len(text)} chars, limit is {LIMIT}"
     assert "Day 7" in ENTRY and "without water" in ENTRY  # the week of neglect is felt
     assert "\n" not in ENTRY  # one line, like a real text
+    assert ENTRY.endswith("stick.")  # punchline lands last, nothing after it
     return True
 
 
